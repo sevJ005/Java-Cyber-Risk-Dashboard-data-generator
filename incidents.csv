@@ -1,0 +1,31 @@
+Date,Type,Risk,Status,Action
+2025-07-30, Phishing Attempt, High, Open, Restore backup
+2025-08-23, System Downtime, Medium, Resolved, Lock account
+2025-08-15, Malware Alert, Medium, Resolved, Investigate access logs
+2025-08-21, Malware Alert, High, Resolved, Restore backup
+2025-08-20, Unauthorized Access, Medium, Resolved, Investigate access logs
+2025-08-09, Malware Alert, Medium, Open, Isolate machine
+2025-08-08, System Downtime, Medium, Resolved, Investigate access logs
+2025-08-12, System Downtime, Low, Open, Lock account
+2025-08-03, Phishing Attempt, Low, In Progress, Isolate machine
+2025-07-28, Malware Alert, Medium, In Progress, Train staff on phishing
+2025-08-02, Failed Login, High, In Progress, Restore backup
+2025-08-21, Unauthorized Access, Medium, Resolved, Investigate access logs
+2025-08-24, Malware Alert, Low, In Progress, Investigate access logs
+2025-08-11, Malware Alert, Medium, Resolved, Isolate machine
+2025-08-16, Failed Login, Medium, In Progress, Lock account
+2025-08-22, Failed Login, Low, In Progress, Isolate machine
+2025-08-01, Phishing Attempt, High, Open, Train staff on phishing
+2025-08-20, Phishing Attempt, Low, In Progress, Train staff on phishing
+2025-08-08, Phishing Attempt, Low, In Progress, Isolate machine
+2025-07-30, Failed Login, High, Resolved, Restore backup
+2025-08-03, Unauthorized Access, High, Open, Isolate machine
+2025-08-15, Phishing Attempt, Low, Resolved, Train staff on phishing
+2025-08-20, Unauthorized Access, Low, Resolved, Lock account
+2025-08-13, Failed Login, Medium, Open, Isolate machine
+2025-08-16, System Downtime, Medium, Resolved, Restore backup
+2025-08-26, System Downtime, High, Resolved, Lock account
+2025-08-15, Phishing Attempt, Low, In Progress, Restore backup
+2025-08-12, Failed Login, High, Resolved, Isolate machine
+2025-08-20, Unauthorized Access, Medium, In Progress, Restore backup
+2025-08-05, Phishing Attempt, Low, In Progress, Isolate machine
